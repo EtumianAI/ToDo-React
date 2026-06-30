@@ -2,7 +2,7 @@ import ToDo from "./components/ToDo.jsx"
 
 const App = () => {
   return (
-    <ToDo />
+      <ToDo />
   )
 }
 
